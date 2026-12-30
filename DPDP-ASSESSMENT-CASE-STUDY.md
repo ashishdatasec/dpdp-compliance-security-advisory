@@ -50,6 +50,10 @@ The depth of review was subject to the agreed engagement scope and available evi
 
 My role focused on external assessment activities: stakeholder discussions, evidence review, validation, gap identification and recommendations, with limited project coordination. Implementation activities were addressed within the engagement's agreed implementation scope. Assessment conclusions were based on the evidence available for the areas reviewed.
 
+## Engagement outcome
+
+The engagement delivered a clearer, evidence-based view of the organisation's personal-data processing across the departments and processes reviewed. Existing RoPA entries were checked against business processes and systems, gaps and inaccurate or incomplete records were identified, and practical recommendations were provided to strengthen privacy documentation and DPDP implementation. The work gave the organisation a structured set of improvement areas to take forward.
+
 ## Capabilities demonstrated
 
 - External DPDP assessment.
@@ -62,4 +66,4 @@ My role focused on external assessment activities: stakeholder discussions, evid
 
 ## Confidentiality
 
-Client identity, customer records, personal data and confidential engagement evidence are not published. This case study describes one engagement and does not claim results, remediation closure or compliance status that have not been stated and verified.
+Client identity, customer records, personal data and confidential engagement evidence are not published. This case study describes the assessment activities and outcomes that can be shared without disclosing client-confidential information. It does not claim a government approval or certification.
