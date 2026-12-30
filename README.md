@@ -3,21 +3,27 @@
 **DPDP implementation | Privacy governance | Cybersecurity advisory | Audit and compliance assurance**
 
 **Portfolio owner:** Ashish Kumar Jha  
-**Professional positioning:** Cybersecurity, Privacy and Compliance professional with 12+ years of experience. PMP-certified Project Manager with experience in IT infrastructure, cybersecurity, risk and compliance, privacy assessments and stakeholder-led delivery.
+**Professional positioning:** Cybersecurity, Privacy and Compliance professional with 12+ years of experience. PMP-certified Project Manager with experience in IT infrastructure, cybersecurity, risk and compliance, privacy assessments and stakeholder-led delivery.  
+**Contact:** ashish@infosecashish.com
 
 ## Professional profile
 
 I work across cybersecurity, privacy and compliance, combining audit and assessment activities with project planning, stakeholder coordination and delivery governance. My relevant credentials include:
 
-- Project Management Professional (PMP)
-- ISO/IEC 27001 Lead Auditor
-- ISO/IEC 42001 Lead Implementer
+- Project Management Professional (PMP) – Project Management Institute
+- ISO/IEC 27001:2022 Information Security Management System Lead Auditor
+- ISO/IEC 42001:2023 Artificial Intelligence Management System Lead Auditor
+- WDTD ISO/IEC 42001 Lead Implementer
+- Certified AI Security Specialist (CAISS)
+- Certified GDPR Lead Implementer
+- Certified NIST CSF 2.0 Lead Implementer
+- WDTD Certified Artificial Intelligence Trust Leader (AITL)
 
 My work includes DPDP-aligned privacy assessments, GDPR gap-assessment activities, privacy governance and policy review, evidence-based control assessment, risk identification, remediation recommendations and management reporting.
 
 ## Relevant DPDP and privacy experience
 
-My experience includes audit and assessment engagements across six organisations. Customer identities and confidential engagement information are not disclosed due to confidentiality obligations.
+My experience includes a DPDP assessment and implementation validation engagement. The client identity and confidential engagement information are not disclosed due to confidentiality obligations.
 
 Activities I have undertaken include:
 
