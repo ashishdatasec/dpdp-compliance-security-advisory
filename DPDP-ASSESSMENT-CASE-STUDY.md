@@ -62,6 +62,6 @@ The role was primarily focused on audit and assessment activities, including sta
 
 ## Confidentiality and accuracy statement
 
-This case study describes the user's actual assessment experience at a level that does not identify the customer or disclose confidential engagement information. It does not publish customer records, personal data, evidence, specific findings, risk ratings or compliance outcomes. No result or remediation closure is claimed where it has not been stated and verified.
+This case study describes the assessment experience at a level that does not identify the customer or disclose confidential engagement information. It does not publish customer records, personal data, evidence, specific findings, risk ratings or compliance outcomes. No result or remediation closure is claimed where it has not been stated and verified.
 
 The wider repository contains reusable delivery methods, workpaper structures and operational guidance. Their presence does not mean every workstream or document was delivered as part of this specific engagement.
