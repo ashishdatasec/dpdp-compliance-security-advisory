@@ -13,8 +13,8 @@
 
 ## DPDP and related training
 
-- DPDP Act 2025 Implementation Training – Ministry of Security (MOS).
-- Decoding India's DPDPA: Practical Implementation & AI Impact – InfoSecTrain (8 hours; 8 CPE).
+- DPDP Act 2025 Implementation Training – Ministry of Security (MOS), 16 CPE hours, 20 December 2025.
+- Decoding India's DPDPA: Practical Implementation & AI Impact – InfoSecTrain webinar/masterclass, 8 hours, 8 CPE, 25 July 2026.
 - PCI DSS v4.0.1 Bootcamp – QRC / Ministry of Security (16 CPE hours).
 
-The titles above follow the wording visible on the certificates and training records supplied. The ISO/IEC 27001 and ISO/IEC 42001 Lead Auditor records state that the courses are certified by Exemplar Global for training. The DPDP Act 2025 record is an implementation training certificate, not a credential titled DPDP Lead Implementer.
+The titles above follow the wording visible on the certificates and training records supplied. The ISO/IEC 27001 and ISO/IEC 42001 Lead Auditor records state that the courses are certified by Exemplar Global for training.
